@@ -1,2 +1,2 @@
-YouTube-Music-Morphe: 9.35.54 [patches-2.5.0.mpp]  
-Upstream-Sync: 521  
+YouTube-Music-Morphe: 9.35.54 [patches-2.6.0-dev.1.mpp]  
+Upstream-Sync: 522  
