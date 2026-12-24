@@ -88,7 +88,7 @@ jobs:
           UPDATE_CFG=$(./build.sh "${{ github.workspace }}/config.toml" --config-update)
 
           # Check upstream release tag to trigger if new upstream release is published
-          upstream_rel=$(gh api "repos/MANCrimSon/YouTube-ReVanced-Extended/releases" -q '.[0].tag_name' 2>/dev/null || :)
+          upstream_rel=$(gh api "repos/MANCrimSon/YouTube-ReVanced-Extended/releases/latest" -q '.tag_name' 2>/dev/null || :)
           if [ -n "$upstream_rel" ]; then
             if ! grep -qF "Upstream-Sync: $upstream_rel" state.md 2>/dev/null; then
               echo "New upstream release detected: $upstream_rel"
@@ -423,7 +423,7 @@ jobs:
       - name: Commit module json changes
         if: ${{ inputs.only_apps || steps.cfg.outputs.should_build != 'false' }}
         run: |
-          upstream_rel=$(gh api "repos/MANCrimSon/YouTube-ReVanced-Extended/releases" -q '.[0].tag_name' 2>/dev/null || :)
+          upstream_rel=$(gh api "repos/MANCrimSon/YouTube-ReVanced-Extended/releases/latest" -q '.tag_name' 2>/dev/null || :)
           if [ -n "$upstream_rel" ]; then
             grep -v "^Upstream-Sync:" state.md > state.md.tmp 2>/dev/null || :
             mv -f state.md.tmp state.md 2>/dev/null || :
