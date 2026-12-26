@@ -16,3 +16,16 @@ uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 addon-patches = "bin/update-check.mpp"
 patcher-args = '-O appIcon=original -e "Custom branding"'
+
+[YouTube-Morphe]
+enabled = true
+app-name = "YouTube"
+rv-brand = "Morphe"
+build-mode = "apk"
+patches-source = "MorpheApp/morphe-patches"
+patches-version = "latest"
+archive-dlurl = "https://archive.org/download/crimsonman/apks/com.google.android.youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
+addon-patches = "bin/update-check.mpp"
+patcher-args = '-O appIcon=original -e "Custom branding"'
