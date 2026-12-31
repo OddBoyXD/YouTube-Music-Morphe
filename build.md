@@ -1,4 +1,5 @@
 YouTube-Morphe: 21.35.448  
+YouTube-Music-Morphe: 9.35.54  
 
 Install instructions: [NonRoot](https://github.com/OddBoyXD/YouTube-Music-Morphe#nonroot) · [Root](https://github.com/OddBoyXD/YouTube-Music-Morphe#root)
   
